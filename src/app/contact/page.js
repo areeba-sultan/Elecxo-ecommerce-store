@@ -14,7 +14,7 @@ export default function ContactPage() {
         <div className="max-w-6xl mx-auto text-center mb-12">
           <h2 className="text-3xl font-bold text-gray-800">Contact Us</h2>
           <p className="text-gray-500 mt-3">
-            We'd love to hear from you! Whether you have a question about products, orders, or anything else — our team is ready to answer all your questions.
+            We&apos;d love to hear from you! Whether you have a question about products, orders, or anything else — our team is ready to answer all your questions.
           </p>
         </div>
 

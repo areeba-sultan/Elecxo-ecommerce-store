@@ -1,6 +1,7 @@
 "use client";
 import Navbar from "../../../components/Navbar";
 import Footer from "../../../components/Footer";
+import Image from "next/image";
 
 export default function AboutPage() {
   return (
@@ -79,7 +80,7 @@ export default function AboutPage() {
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
             {/* Member 1 */}
             <div className="bg-white p-6 rounded-2xl shadow-md hover:shadow-lg transition border border-gray-100">
-              <img
+              <Image
                 src="/images/team/founder.png"
                 alt="Areeba Mehar"
                 className="w-28 h-28 mx-auto rounded-full mb-4 object-cover"
@@ -92,7 +93,7 @@ export default function AboutPage() {
 
             {/* Member 2 */}
             <div className="bg-white p-6 rounded-2xl shadow-md hover:shadow-lg transition border border-gray-100">
-              <img
+              <Image
                 src="/images/team/marketing.png"
                 alt="Usman Ahmed"
                 className="w-28 h-28 mx-auto rounded-full mb-4 object-cover"
@@ -105,7 +106,7 @@ export default function AboutPage() {
 
             {/* Member 3 */}
             <div className="bg-white p-6 rounded-2xl shadow-md hover:shadow-lg transition border border-gray-100">
-              <img
+              <Image
                 src="/images/team/support.png"
                 alt="Sara Khan"
                 className="w-28 h-28 mx-auto rounded-full mb-4 object-cover"
