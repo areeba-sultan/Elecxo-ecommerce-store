@@ -1,0 +1,58 @@
+const laptopData = [
+  {
+    id: 1,
+    name: "MacBook Air M2",
+    price: "$1199",
+    img: "/laptop/lap1.png",
+    category: "Laptop",
+    description: "A sleek and ultra-portable 13.6″ laptop powered by the Apple M2 chip, featuring a stunning Liquid Retina display, fan-less design, and up to 18 hours of battery life.",
+    rating: 4.8,
+  },
+  {
+    id: 2,
+    name: "HP Pavilion x360",
+    price: "$799",
+    img: "/laptop/lap2.png",
+    category: "Laptop",
+    description: "HP Pavilion x360 14″ 2-in-1 Laptop offers a versatile touch-screen convertible design, 14″ Full HD display, and Intel Core processing",
+    rating: 4.5,
+  },
+  {
+    id: 3,
+    name: "Dell XPS 13",
+    price: "$999",
+    img: "/laptop/lap3.png",
+    category: "Laptop",
+    description: "Dell XPS 13 is an ultra-thin 13.4″ premium laptop boasting top-tier performance, stunning display, and exceptional build quality.",
+    rating: 4.9,
+  },
+  {
+    id: 4,
+    name: "Lenovo ThinkPad X1",
+    price: "$1099",
+    img: "/laptop/lap4.png",
+    category: "Laptop",
+    description: "Lenovo ThinkPad X1 Yoga 14″ (Intel i7, 16 GB RAM, 256 GB SSD, Windows 10 Pro) is a high-end 2-in-1 laptop offering premium performance and versatile usability.",
+    rating: 4.8,
+  },
+  {
+    id: 5,
+    name: "Huawei MateBook X Pro",
+    price: "$1099",
+    img: "/laptop/lap5.png",
+    category: "Laptop",
+    description: "The Huawei MateBook X Pro (2021, 13.9″ i7/16 GB/1 TB) offers a stunning 3K touchscreen display, slim 1.33 kg metal chassis, and powerful Intel Core i7-1165G7 performance in a premium ultra-portable package.",
+    rating: 4.5,
+  },
+  {
+    id: 4,
+    name: "ASUS ProArt StudioBook",
+    price: "$1099",
+    img: "/laptop/lap6.png",
+    category: "Laptop",
+    description: "ASUS ProArt StudioBook Pro 17 – 17″ WUXGA NanoEdge mobile workstation with Intel i7 & pro-grade graphics, built for creative performance.",
+    rating: 4.7,
+  },
+];
+
+export default laptopData;
